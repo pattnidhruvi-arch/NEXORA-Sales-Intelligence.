@@ -1,6 +1,6 @@
 <div align="center">
 
-![NEXORA Project Banner](Assets/banner.png)
+![NEXORA Hero Banner](hero_banner.png)
 
 # ✦ NEXORA
 ## SALES INTELLIGENCE & PERFORMANCE ANALYTICS
@@ -43,23 +43,33 @@ This project uses Microsoft Power BI to explore sales performance, profitability
 
 ## 🎨 03. Visual Experience
 
-### Project Hero Overview
-![NEXORA Hero Overview](Assets/hero_overview.png)
+### Visual 01 — Page 1: Sales Dashboard
+![Sales Dashboard](01_sales_dashboard.png)
 
-### Visual 01 — Executive Sales Overview
-![Executive Sales Overview](Screenshots/01_executive_overview.png)
+---
 
-### Visual 02 — Revenue Performance
-![Revenue Performance](Screenshots/02_revenue_analysis.png)
+### Visual 02 — Page 2: Detailed Sales Data
+![Detailed Sales Data](02_detailed_sales_data.png)
 
-### Visual 03 — Regional Intelligence
-![Regional Intelligence](Screenshots/03_regional_analysis.png)
+---
 
-### Visual 04 — Product Insights
-![Product Insights](Screenshots/04_product_insights.png)
+### Visual 03 — Executive Overview
+![Executive Overview](03_executive_overview.png)
 
-### Visual 05 — Detailed Sales Records (Page 2)
-![Detailed Sales Records](Screenshots/05_detailed_records.png)
+---
+
+### Visual 04 — Monthly Revenue & Unit Trend
+![Monthly Revenue Trend](04_sales_trend.png)
+
+---
+
+### Visual 05 — Regional Sales Summary
+![Regional Sales Summary](05_regional_summary.png)
+
+---
+
+### Visual 06 — Profit Analysis
+![Profit Analysis](06_profit_analysis.png)
 
 ---
 
@@ -117,30 +127,21 @@ The project follows a structured data preparation workflow.
 
 The report includes four important performance indicators:
 
-| KPI | Purpose |
-|---|---|
-| Total Sales | Overall revenue |
-| Total Profit | Business profitability |
-| Total Quantity | Units sold |
-| Average Discount | Average discount applied |
-
-These indicators provide a quick overview of business performance.
+| KPI | Value | Purpose |
+|---|---|---|
+| Total Sales | `$2.30M` | Overall revenue |
+| Total Profit | `$286.40K` | Business profitability |
+| Total Quantity | `38K` | Units sold |
+| Average Discount | `0.16` (`16%`) | Average discount applied |
 
 ---
 
 ## 📈 08. Analytical Visualizations
 
-**Sales by Category**  
-Compare revenue across different product categories.
-
-**Profit by Region**  
-Understand profitability across geographical regions.
-
-**Interactive Analysis**  
-Use Region and Category slicers to explore different sections of the dataset.
-
-**Detailed Order Records**  
-Explore order-level information through the second report page.
+- **Sales by Category:** Compare revenue across different product categories.
+- **Profit by Region:** Understand profitability across geographical regions.
+- **Interactive Analysis:** Use Region and Category slicers to explore different sections of the dataset.
+- **Detailed Order Records:** Explore order-level information through the second report page.
 
 ---
 
@@ -159,35 +160,22 @@ Explore order-level information through the second report page.
 ## 🏗️ 10. Project Architecture
 
 ```text
-NEXORA-SALES-INTELLIGENCE/
+NEXORA-Sales-Intelligence./
 │
-├── Assets/
-│   ├── banner.png
-│   └── hero_overview.png
-│
-├── Dataset/
-│   └── Superstore.csv
-│
-├── Screenshots/
-│   ├── 01_executive_overview.png
-│   ├── 02_revenue_analysis.png
-│   ├── 03_regional_analysis.png
-│   ├── 04_product_insights.png
-│   └── 05_detailed_records.png
-│
-├── Theme/
-│   └── theme.json
-│
+├── hero_banner.png
+├── 01_sales_dashboard.png
+├── 02_detailed_sales_data.png
+├── 03_executive_overview.png
+├── 04_sales_trend.png
+├── 05_regional_summary.png
+├── 06_profit_analysis.png
 ├── Superstore_Project.pbix
-│
 └── README.md
 ```
 
 ---
 
 ## 🔄 11. Business Intelligence Workflow
-
-![NEXORA Workflow](Assets/workflow.png)
 
 ```text
 RAW SALES DATA ➔ DATA IMPORT ➔ POWER QUERY ➔ DATA CLEANING ➔ DATA MODEL ➔ POWER BI VISUALIZATION ➔ INTERACTIVE DASHBOARD ➔ BUSINESS INSIGHTS
@@ -197,8 +185,6 @@ RAW SALES DATA ➔ DATA IMPORT ➔ POWER QUERY ➔ DATA CLEANING ➔ DATA MODEL 
 
 ## 🎨 12. Design Identity
 
-NEXORA uses a modern visual identity.
-
 | Design Element | Colour |
 |---|---|
 | Primary | Midnight Navy |
@@ -207,16 +193,14 @@ NEXORA uses a modern visual identity.
 | Highlight | Gold |
 | Text | Dark Charcoal |
 
-The design aims to create a clean, readable and professional analytics experience.
-
 ---
 
 ## 💡 13. Business Insights
 
 - **Highest-performing product category:** Technology leads overall revenue generation.
 - **Most profitable region:** West and East regions generate the highest profit margins.
-- **Discount impact:** Higher discounts (above 20%) noticeably reduce net profitability.
-- **Order granularity:** Page 2 allows quick filtering by customer, date, and product line for detailed audits.
+- **Total Sales & Profit:** Generated `$2.30M` in total sales with `$286.40K` net profit across `38K` units sold.
+- **Discount Impact:** Average discount sits at `16%`; higher discounts noticeably reduce profit margins.
 
 ---
 
@@ -260,8 +244,6 @@ The design aims to create a clean, readable and professional analytics experienc
 
 ## 🎓 17. Learning Outcomes
 
-Through this project, I demonstrated:
-
 - Data importing and Power Query transformations.
 - Business data visualization and KPI development.
 - Interactive filtering and dashboard formatting.
@@ -275,6 +257,7 @@ Through this project, I demonstrated:
 Power BI | Data Analytics | Business Intelligence  
 **Institute:** Red & White Skill Education  
 **Project:** Practical Report 1  
+**GitHub:** [NEXORA-Sales-Intelligence](https://github.com.)
 
 <div align="center">
 
