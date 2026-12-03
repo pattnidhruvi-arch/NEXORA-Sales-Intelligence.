@@ -1,15 +1,12 @@
 <div align="center">
 
-![NEXORA Hero Banner](hero_banner.png)
-
-# ✦ NEXORA
-## SALES INTELLIGENCE & PERFORMANCE ANALYTICS
+<img src="https://vercel.app" width="100%"/>
 
 **Turning Sales Data Into Smarter Business Decisions**
 
-![Power BI](https://shields.io)
-![Project](https://shields.io)
-![Status](https://shields.io)
+[![Power BI](https://shields.io)](https://microsoft.com)
+[![Project](https://shields.io)](#)
+[![Status](https://shields.io)](#)
 
 </div>
 
@@ -43,33 +40,13 @@ This project uses Microsoft Power BI to explore sales performance, profitability
 
 ## 🎨 03. Visual Experience
 
-### Visual 01 — Page 1: Sales Dashboard
+### Page 1 — Executive Sales Dashboard
 ![Sales Dashboard](01_sales_dashboard.png)
 
 ---
 
-### Visual 02 — Page 2: Detailed Sales Data
+### Page 2 — Detailed Sales & Order Records
 ![Detailed Sales Data](02_detailed_sales_data.png)
-
----
-
-### Visual 03 — Executive Overview
-![Executive Overview](03_executive_overview.png)
-
----
-
-### Visual 04 — Monthly Revenue & Unit Trend
-![Monthly Revenue Trend](04_sales_trend.png)
-
----
-
-### Visual 05 — Regional Sales Summary
-![Regional Sales Summary](05_regional_summary.png)
-
----
-
-### Visual 06 — Profit Analysis
-![Profit Analysis](06_profit_analysis.png)
 
 ---
 
@@ -162,13 +139,8 @@ The report includes four important performance indicators:
 ```text
 NEXORA-Sales-Intelligence./
 │
-├── hero_banner.png
 ├── 01_sales_dashboard.png
 ├── 02_detailed_sales_data.png
-├── 03_executive_overview.png
-├── 04_sales_trend.png
-├── 05_regional_summary.png
-├── 06_profit_analysis.png
 ├── Superstore_Project.pbix
 └── README.md
 ```
