@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="Assets/banner.png" alt="NEXORA – Sales Intelligence & Performance Analytics" width="100%"/>
-</p>
-
 # ✦ NEXORA
 ## SALES INTELLIGENCE & PERFORMANCE ANALYTICS
 
@@ -47,7 +43,41 @@ This project uses Microsoft Power BI to explore sales performance, profitability
 
 ---
 
-## 🎯 03. Business Objectives
+## 🎨 03. Visual Experience
+
+### Visual 01 — Executive Sales Overview
+
+`Screenshots/01_executive_overview.png`
+
+> Add your first dashboard screenshot here.
+
+### Visual 02 — Revenue Performance
+
+`Screenshots/02_revenue_analysis.png`
+
+> Add your revenue analysis screenshot here.
+
+### Visual 03 — Regional Intelligence
+
+`Screenshots/03_regional_analysis.png`
+
+> Add your regional analysis screenshot here.
+
+### Visual 04 — Product Insights
+
+`Screenshots/04_product_insights.png`
+
+> Add your product analysis screenshot here.
+
+### Visual 05 — Mobile Dashboard Preview
+
+`Screenshots/05_mobile_preview.png`
+
+> Add a mobile-layout screenshot here if you create one.
+
+---
+
+## 🎯 04. Business Objectives
 
 - Understand overall sales performance.
 - Evaluate total profit and quantity sold.
@@ -59,7 +89,7 @@ This project uses Microsoft Power BI to explore sales performance, profitability
 
 ---
 
-## 🗂️ 04. Dataset Information
+## 🗂️ 05. Dataset Information
 
 **Dataset:** Sample Superstore Sales Dataset
 
@@ -84,7 +114,7 @@ https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
 
 ---
 
-## 🧹 05. Data Preparation — Power Query
+## 🧹 06. Data Preparation — Power Query
 
 The project follows a structured data preparation workflow.
 
@@ -103,7 +133,7 @@ The project follows a structured data preparation workflow.
 
 ---
 
-## 💎 06. KPI Intelligence
+## 💎 07. KPI Intelligence
 
 The report includes four important performance indicators:
 
@@ -118,7 +148,7 @@ These indicators provide a quick overview of business performance.
 
 ---
 
-## 📈 07. Analytical Visualizations
+## 📈 08. Analytical Visualizations
 
 **Sales by Category**
 
@@ -138,7 +168,7 @@ Explore order-level information through the second report page.
 
 ---
 
-## 🎛️ 08. Interactive Features
+## 🎛️ 09. Interactive Features
 
 - Region slicer
 - Category slicer
@@ -150,16 +180,25 @@ Explore order-level information through the second report page.
 
 ---
 
-## 🏗️ 09. Project Architecture
+## 🏗️ 10. Project Architecture
 
 ```text
 NEXORA-SALES-INTELLIGENCE/
 │
 ├── Assets/
-│   └── banner.png
+│   ├── banner.png
+│   ├── logo.png
+│   └── workflow.png
 │
 ├── Dataset/
 │   └── Superstore.csv
+│
+├── Screenshots/
+│   ├── 01_executive_overview.png
+│   ├── 02_revenue_analysis.png
+│   ├── 03_regional_analysis.png
+│   ├── 04_product_insights.png
+│   └── 05_mobile_preview.png
 │
 ├── Theme/
 │   └── theme.json
@@ -171,7 +210,7 @@ NEXORA-SALES-INTELLIGENCE/
 
 ---
 
-## 🔄 10. Business Intelligence Workflow
+## 🔄 11. Business Intelligence Workflow
 
 ```text
 RAW SALES DATA
@@ -193,7 +232,7 @@ BUSINESS INSIGHTS
 
 ---
 
-## 🎨 11. Design Identity
+## 🎨 12. Design Identity
 
 NEXORA uses a modern visual identity.
 
@@ -209,7 +248,7 @@ The design aims to create a clean, readable and professional analytics experienc
 
 ---
 
-## 💡 12. Business Insights
+## 💡 13. Business Insights
 
 The following findings will be completed using actual dashboard values:
 
@@ -224,7 +263,7 @@ The following findings will be completed using actual dashboard values:
 
 ---
 
-## ✅ 13. PR 1 Assignment Checklist
+## ✅ 14. PR 1 Assignment Checklist
 
 - [ ] Connect to Superstore dataset.
 - [ ] Explore Power Query Editor.
@@ -244,7 +283,7 @@ The following findings will be completed using actual dashboard values:
 
 ---
 
-## 🚀 14. Future Enhancements
+## 🚀 15. Future Enhancements
 
 - Advanced DAX calculations.
 - Year-over-Year sales analysis.
@@ -256,7 +295,7 @@ The following findings will be completed using actual dashboard values:
 
 ---
 
-## 💻 15. How to Open the Project
+## 💻 16. How to Open the Project
 
 1. Install Microsoft Power BI Desktop.
 2. Download or clone this repository.
@@ -267,7 +306,7 @@ The following findings will be completed using actual dashboard values:
 
 ---
 
-## 🎓 16. Learning Outcomes
+## 🎓 17. Learning Outcomes
 
 Through this project, I aim to demonstrate:
 
@@ -282,7 +321,7 @@ Through this project, I aim to demonstrate:
 
 ---
 
-## 👩‍💻 17. Project Author
+## 👩‍💻 18. Project Author
 
 **Dhruvi Pattni**
 
